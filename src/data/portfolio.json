@@ -1,9 +1,9 @@
 {
     "projects": [
         {
-            "title": "Modular laravel cms",
-            "slug": "modular-laravel-cms",
-            "description": "tralala",
+            "title": "Modular laravel app",
+            "slug": "modular-laravel-app",
+            "description": "A personal project used for now mostly as a exercise in coding, but the final premise is to have a ready-to-go basis from a CMS, that has everything necessary for a developer as well as basic user functionality, so than when implementing something concrete, one must not setup users, telescope, logs tec all over again.<br><br>The modular architecture allows to keep groups of functionality under guard (example, in a new app core functionality should not be touched unless there is serious reason to do so, and if there is, te core template should get an update), and the functionalities take a load of after setting them once. These functionalities include: telescope and logging, user roles and permissions, email notifications setup, admin panel as well as auth, separation of auth, admin and frontend logic areas.",
             "categories": [
                 "hobby-project",
                 "modular",
@@ -20,58 +20,30 @@
             ],
             "previewImage": "",
             "web": null,
-            "github": ""
+            "github": "https://github.com/zuky-dev/laravel-backbone"
         },
         {
-            "title": "FalconRS.sk",
-            "description": "",
+            "title": "Step manager buy journey",
+            "slug": "step-manager-journey",
+            "description": "When reworking customer buy journey I took inspiration of a colleagues Step Manager, from another part of the system.<br><br> The idea is pretty simple, the manager has defined all the steps as classes with their order, and each step class has clearly defined step forward, step back, definition of complete and display view, amongst other things. With this rather simple setup, very many complicated stepping mechanisms are possible and it was eye opening. The first iteration of this was rather clunky, used url parameter to track set step data, but latter iterations went to cookie tracking thewe data points.<br><br> Due to the signed NDAs I'm not able to disclose more information.",
             "categories": [
-                "",
-                ""
+                "combinatorics",
+                "ocr"
             ],
             "technologiesDevicons": [
-                "wordpress"
+                "laravel"
             ],
             "previewImage": "",
-            "web": "",
-            "github": ""
-        },
-        {
-            "title": "Ryong.sk",
-            "description": "",
-            "categories": [
-                "",
-                ""
-            ],
-            "technologiesDevicons": [
-                "wordpress"
-            ],
-            "previewImage": "",
-            "web": "",
-            "github": ""
-        },
-        {
-            "title": "Artefact.sk",
-            "description": "",
-            "categories": [
-                "",
-                ""
-            ],
-            "technologiesDevicons": [
-                "laravel",
-                "vuejs",
-                "mysql"
-            ],
-            "previewImage": "",
-            "web": "",
-            "github": ""
+            "web": null,
+            "github": null
         },
         {
             "title": "Spread visualisation",
-            "description": "",
+            "slug": "spread-visualisation",
+            "description": "A small project that handles getting and displaying top 5 orderbooks from cexio in a graph",
             "categories": [
-                "",
-                ""
+                "finance-apis",
+                "done-in-a-day"
             ],
             "technologiesDevicons": [
                 "laravel",
@@ -79,15 +51,15 @@
                 "vitejs"
             ],
             "previewImage": "",
-            "web": "",
-            "github": ""
+            "github": "https://github.com/zuky-dev/spread-visualisation/"
         },
         {
-            "title": "DataOnSteroids treeview",
-            "description": "",
+            "title": "Analytical data nodeview",
+            "slug": "analytical-nodeview",
+            "description": "For a client I developed a neat solution for a problem about displayng analytical data.<br><br> I tackled this as a small vue app that interacts with the backend api for getting the necessary data and puts it into a D3 display. The display looked like a multi node-vertice graph, where the sizes of nodes and vertices were determined via some factors. Upon interacting with the nodes and vertices you could get more info in the form of a popover.<br><br> The second part of this was the backend api. Getting the necessary data and returning it in a understandable format was a feat by itself (nodes, vertices, sizes, external limitations, optimization for speed).<br><br> Due to the signed NDAs I'm not able to disclose more information, but I'm very proud at this implementation.",
             "categories": [
-                "",
-                ""
+                "data-analysis",
+                "optimization"
             ],
             "technologiesDevicons": [
                 "laravel",
@@ -95,15 +67,16 @@
                 "d3js"
             ],
             "previewImage": "",
-            "web": "",
-            "github": ""
+            "web": null,
+            "github": null
         },
         {
             "title": "Sport analysis for sport club",
-            "description": "",
+            "slug": "sport-analysis-web",
+            "description": "My diploma thesis faces a conundrum right at the start. I wanted to do something related to sports and laravel/vue. Near the choosing of the thesis I came across a older article talking about sport performance in the way of a tree summary of sub performances for a particular sport, and I thought that the idea could be generalized into a custom sport performance tree builder for any sport and any category. Thankfully the idea got accepted.<br><br> The, now dated webapp handled creating sport performance templates via a tree structure (notes are concrete or combined performances and vertices store the information how child node calculates into the parent node), and also handling performance tracking and calculation of concrete athletes.",
             "categories": [
-                "",
-                ""
+                "university",
+                "diploma-thesis"
             ],
             "technologiesDevicons": [
                 "laravel",
@@ -111,16 +84,16 @@
                 "mysql"
             ],
             "previewImage": "",
-            "web": "",
-            "github": ""
+            "web": null,
+            "github": null
         },
         {
             "title": "FEI Tartarus",
-            "slug": "tartarus",
-            "description": "",
+            "slug": "fei-tartarus",
+            "description": "During my studies we came across a course that handled project development as a team with continous development. My teams task was to add multi user support via websockets into a angular app that handled modeling of petri flows.<br><br> Together we tackled the problem. My contribution was mainly the co-developed webapp (in vue) that was supposed to be our team page and our session board, keeping the agenda in good state as well as handling some edge cases that came from multiple websocketed communications editting the same piece of data.<br><br> This about me page is inspired by this project's webpage, though build on the current libraries and technologies.",
             "categories": [
-                "",
-                ""
+                "university",
+                "learning"
             ],
             "technologiesDevicons": [
                 "vuejs",
@@ -129,15 +102,77 @@
                 "websockets"
             ],
             "previewImage": "",
+            "web": "https://fei-tartarus.github.io/",
+            "github": "https://github.com/fei-tartarus?tab=repositories"
+        },
+        {
+            "title": "Falconrs.sk",
+            "slug": "falcon-rs",
+            "description": "For my current buddies at Falcon TKD RS, I reworked their rather complex wordpress webapp into a simple one page design that is displaying only the necessary things. In time it will be reworked completely into laravel and livewire with much more functionality",
+            "categories": [
+                "helping-out",
+                "wip"
+            ],
+            "technologiesDevicons": [
+                "wordpress"
+            ],
+            "previewImage": "",
+            "web": "https://falconrs.sk/",
+            "github": null
+        },
+        {
+            "title": "Ryong.sk",
+            "slug": "ryong-ba",
+            "description": "For my old buddies at Ryong TKD BA I created a simple wordpress website, with the main focus of being able to display their rather complicated timetable. The website is dated by this point, and it's my first encounter with wordpress so thats why I included it here.",
+            "categories": [
+                "helping-out",
+                "wip"
+            ],
+            "technologiesDevicons": [
+                "wordpress"
+            ],
+            "previewImage": "",
+            "web": "https://ryong.sk/"
+        },
+        {
+            "title": "Artefact.sk",
+            "slug": "artefact-web",
+            "description": "My first production website. It is a laravel + vue CMS for a architectural company. The system is fairly old and needs revision at this point, but the design thil looks rather fine I believe.",
+            "categories": [
+                "first-to-production",
+                "refactoring-due"
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "vuejs",
+                "mysql"
+            ],
+            "previewImage": "",
+            "web": "https://artefact.sk/"
+        },
+        {
+            "title": "PDF text extraction",
+            "slug": "pdf-text-extraction",
+            "description": "Before chrome added automatic ocr and text extraction, I built something similar for a client. The premise was to have non native PDF files (meaning scanned pages for example) be OCR'd and have a overlay layer layering transparent text over the pdf so that you con easily highlight and copy the necessary text.<br><br> The OCR part was easy, there are apis for that, I think I used Google Vision. The overlay was brutally hard though. I'm not going to lay out every single issue but here are some: text sizing and scaling, text rotation and positioning using trigonometry, text fitting.<br><br> Due to the signed NDAs I'm not able to disclose more information, though if you take my word for it, this was the single most hardcore programming thing I did in the shear scale of difficulity.",
+            "categories": [
+                "difficult",
+                "ocr"
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "google"
+            ],
+            "previewImage": "",
             "web": null,
             "github": null
         },
         {
             "title": "Webtech projects",
-            "description": "",
+            "slug": "webtech-projects",
+            "description": "The group of projects we were given at the University's courses for web applications.<br><br> As for why I'm including them as a part of the portfolio, the answer is quite simple: since web applications are my passion, I always tried to do something a little extra.<br><br>PS.: I was not realy mindful of responsivity so some parts of the pages may appear broken.",
             "categories": [
-                "",
-                ""
+                "university",
+                "learning"
             ],
             "technologiesDevicons": [
                 "javascript",
@@ -152,47 +187,21 @@
         },
         {
             "title": "Nyan Cat",
-            "description": "",
+            "slug": "nyan-cat",
+            "description": "This was a challenge I set up for myself while traveling via train (aprox. 3 hour ride). The challenge was quite simple: to code the, then viral, nyan cat video into a webpage and have it handle responsivity, random sparkle generation as well as the sound (which is now broken due to no document interaction first policy), all of that till I get off the train or the battery on my laptop dies, whichever comes first.<br><br> There was not enough time to come up with someting overly sophisticated. I was proficient with SASS and jQuery and used that to my andvantage.<br><br> I remember building the cat object by object, nearly pixel by pixel, and it was divided into sections (the head, the body, the paws, the rainbow) and animating each of them separately, also having the rainbow be generated based on device width.<br><br> As for the efects they are randomized in terms of position but the animation is basically a transition between 4 different states. as for the animation, I basically had a time interval and css animation that did the heavy lifting.<br><br> All in all i managed to finish it in about 2,5 hours.",
             "categories": [
-                "",
-                ""
+                "challenge",
+                "done-in-a-day"
             ],
             "technologiesDevicons": [
                 "html5",
-                "css3",
-                "javascript"
+                "sass",
+                "javascript",
+                "jquery"
             ],
             "previewImage": "",
-            "web": "",
-            "github": ""
-        },
-        {
-            "title": "",
-            "description": "",
-            "categories": [
-                "",
-                ""
-            ],
-            "technologiesDevicons": [
-                ""
-            ],
-            "previewImage": "",
-            "web": "",
-            "github": ""
-        },
-        {
-            "title": "",
-            "description": "",
-            "categories": [
-                "",
-                ""
-            ],
-            "technologiesDevicons": [
-                ""
-            ],
-            "previewImage": "",
-            "web": "",
-            "github": ""
+            "web": "https://zuky-dev.github.io/nyan-cat/",
+            "github": "https://zuky-dev.github.io/nyan-cat/"
         }
     ]
 }
