@@ -1,0 +1,134 @@
+{
+    "introduction": "Hello, I'm Lukáš, nice to meet you & Welcome to my page!",
+    "description": "Laravel/Livewire/Vue Developer with 6+ Years of experience building Web applications, CRM and Eshop systems, and secure API integrations",
+    "contacts": [
+        {
+            "title": "Mail",
+            "link": "mailto:zuky.dev@gmail.com"
+        },
+        {
+            "title": "LinkedIn",
+            "link": "https://www.linkedin.com/in/luk%C3%A1%C5%A1-odler"
+        }
+    ],
+    "technicalSkills": {
+        "primary": [
+            {
+                "title": "Laravel",
+                "devicon": "laravel"
+            },
+            {
+                "title": "Laravel Livewire",
+                "devicon": "livewire"
+            },
+            {
+                "title": "VueJS",
+                "devicon": "vuejs"
+            },
+            {
+                "title": "Bootstrap",
+                "devicon": "bootstrap"
+            },
+            {
+                "title": "Sass",
+                "devicon": "sass"
+            },
+            {
+                "title": "Docker",
+                "devicon": "docker"
+            },
+            {
+                "title": "Vite",
+                "devicon": "vitejs"
+            },
+            {
+                "title": "MySQL",
+                "devicon": "mysql"
+            }
+        ],
+        "secondary": [
+            {
+                "title": "ELK Stack",
+                "devicon": "elasticsearch"
+            },
+            {
+                "title": "RabbitMQ",
+                "devicon": "rabbitmq"
+            },
+            {
+                "title": "D3JS",
+                "devicon": "d3js"
+            },
+            {
+                "title": "Tailwind",
+                "devicon": "tailwindcss"
+            },
+            {
+                "title": "PHPUnit",
+                "devicon": "php"
+            }
+        ],
+        "other": [
+            {
+                "title": "Arduino",
+                "devicon": "arduino"
+            },
+            {
+                "title": "RaspberryPi",
+                "devicon": "raspberrypi"
+            },
+            {
+                "title": "Python",
+                "devicon": "python"
+            },
+            {
+                "title": "Tensorflow",
+                "devicon": "tensorflow"
+            },
+            {
+                "title": "Tauri",
+                "devicon": "tauri"
+            },
+            {
+                "title": "Claude Code",
+                "devicon": "claude"
+            }
+        ]
+    },
+    "workExperiences": [
+        {
+            "title": "Dataid s.r.o",
+            "icon": "work-experience/dataid.jfif",
+            "position": "Junior -> Senior Backend developer",
+            "highlights": [
+                "Architecture and modular development of CRM & Education systems",
+                "PSD2 adapter integrations",
+                "PDF/OCR document processing",
+                "Custom CMS",
+                "Analytical application featuring an interactive graph structure"
+            ]
+        },
+        {
+            "title": "Orange Slovensko a.s.",
+            "icon": "work-experience/orange.webp",
+            "position": "Senior Laravel developer",
+            "highlights": [
+                "Development of commercial and internal Laravel applications",
+                "Customer journey wizard refactor",
+                "Secure integration of external frontend plugins"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "title": "Faculty of Electrical Engineering and Information Technology, Slovak University of Technology in Bratislava",
+            "icon": "education/fei.svg",
+            "degree": "Ing. (M.Sc. equivalent)",
+            "highlights": [
+                "<strong>Field of study:</strong> Applied Informatics (Computer Science equivalent)",
+                "<strong>Master's Thesis:</strong> Sports Performance Analysis for a Sports Club – design and implementation of a dynamic tree structure for sports performance, transfer functions, and FE–BE communication (Vue + Laravel web application)",
+                "<strong>Team Projects:</strong> Extended a process modeler with real-time collaboration via WebSockets (Angular and Java, socket-level mutex handling, Vue team page), alongside projects focused on ML and data analysis."
+            ]
+        }
+    ]
+}

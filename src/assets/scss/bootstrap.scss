@@ -1,0 +1,47 @@
+// Bootstrap 5, configured to keep the look of the Bootstrap 4 the site was designed with.
+
+// BS4 gutters were 30px (BS5 default is 1.5rem = 24px)
+$grid-gutter-width: 30px;
+
+// BS5 adds an xxl container width (1320px); BS4 topped out at 1140px
+$container-max-widths: (
+    sm: 540px,
+    md: 720px,
+    lg: 960px,
+    xl: 1140px,
+);
+
+// BS5 makes headings scale with the viewport (RFS); BS4 had fixed sizes
+$enable-rfs: false;
+
+// BS4 system font stack
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+// Only the parts the site uses: reboot, grid and utility classes
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/utilities/api";
+@import "bootstrap/scss/list-group";
+
+// BS4 columns were position: relative
+.row>* {
+    position: relative;
+}
+
+// BS5 reboot adds padding-left: 2rem to lists, BS4 didn't
+ul {
+    padding-left: 0;
+}
+
+.list-group-item {
+    background-color: transparent;
+}

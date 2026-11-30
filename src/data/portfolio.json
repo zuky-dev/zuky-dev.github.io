@@ -1,0 +1,198 @@
+{
+    "projects": [
+        {
+            "title": "Modular laravel cms",
+            "slug": "modular-laravel-cms",
+            "description": "tralala",
+            "categories": [
+                "hobby-project",
+                "modular",
+                "livewire",
+                "telescope"
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "livewire",
+                "vitejs",
+                "mysql",
+                "bash",
+                "docker"
+            ],
+            "previewImage": "",
+            "web": null,
+            "github": ""
+        },
+        {
+            "title": "FalconRS.sk",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "wordpress"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "Ryong.sk",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "wordpress"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "Artefact.sk",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "vuejs",
+                "mysql"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "Spread visualisation",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "vuejs",
+                "vitejs"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "DataOnSteroids treeview",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "vuejs",
+                "d3js"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "Sport analysis for sport club",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "laravel",
+                "vuejs",
+                "mysql"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "FEI Tartarus",
+            "slug": "tartarus",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "vuejs",
+                "angularjs",
+                "java",
+                "websockets"
+            ],
+            "previewImage": "",
+            "web": null,
+            "github": null
+        },
+        {
+            "title": "Webtech projects",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "javascript",
+                "bootstrap",
+                "jquery",
+                "vuejs",
+                "php"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "Nyan Cat",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                "html5",
+                "css3",
+                "javascript"
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                ""
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        },
+        {
+            "title": "",
+            "description": "",
+            "categories": [
+                "",
+                ""
+            ],
+            "technologiesDevicons": [
+                ""
+            ],
+            "previewImage": "",
+            "web": "",
+            "github": ""
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+// FontAwesome, Devicons and Bootstrap are imported in src/main.js
+
+//Pace loading bar
+@use './pace';
+
+@font-face {
+    font-family: 'tartarus';
+    src: url('../fonts/distortion.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'montserrat';
+    src: url('../fonts/montserrat.otf');
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+
+    &:hover {
+        text-decoration: none;
+        color: inherit;
+    }
+}
+
+*,
+*::before,
+*::after {
+    transition: 300ms all ease-in-out;
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+}

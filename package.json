@@ -1,0 +1,40 @@
+{
+  "name": "zuky-dev.github.io",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio mini website",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist --nojekyll"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zuky-dev/zuky-dev.github.io.git"
+  },
+  "author": "Lukáš Odler",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zuky-dev/zuky-dev.github.io/issues"
+  },
+  "homepage": "https://zuky-dev.github.io",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^5.15.4",
+    "@tsparticles/slim": "^4.6.0",
+    "@tsparticles/vue3": "^4.6.0",
+    "bootstrap": "^5.3.9",
+    "devicon": "^2.18.0",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.11",
+    "gh-pages": "^6.3.0",
+    "sass-embedded": "^1.108.2",
+    "vite": "^8.4.0"
+  }
+}
