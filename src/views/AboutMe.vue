@@ -3,7 +3,7 @@
 		id="aboutMe"
 		class="d-flex flex-column justify-content-center align-items-center"
 	>
-		<div class="container">
+		<div class="container mt-5">
 			<div class="row">
 				<h1 class="introduction mx-4">{{ introduction }}</h1>
 			</div>

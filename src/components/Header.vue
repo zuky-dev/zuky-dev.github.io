@@ -13,7 +13,7 @@
 					>
 				</li>
 				<li>
-					<router-link to="/portfolio" class="menuitem px-5 py-2 mt-1"
+					<router-link to="/portfolio" class="menuitem px-5 py-2"
 						>portfolio</router-link
 					>
 				</li>
@@ -79,6 +79,7 @@
 		transform: scaleY(0);
 		overflow: hidden;
 		transform-origin: top center;
+		border: 2px solid #181818;
 
 		li {
 			transform-origin: top center;
@@ -87,7 +88,6 @@
 
 			.menuitem {
 				width: 100%;
-				border: 2px solid #eaeaea;
 				position: relative;
 				isolation: isolate;
 
@@ -104,14 +104,12 @@
 				}
 
 				&.active {
-					border-color: #181818;
 					background: #181818;
 					color: #eaeaea;
 					pointer-events: none;
 				}
 
 				&:hover:not(.active) {
-					border-color: #181818;
 					color: #eaeaea;
 
 					&::after {

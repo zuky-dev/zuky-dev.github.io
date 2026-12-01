@@ -2,11 +2,13 @@
 	<main v-if="$route.path != '/' && $route.path != '/error'">
 		<ripple-grid-background />
 		<site-header />
-		<router-view v-slot="{ Component }">
-			<transition name="slide">
-				<component :is="Component" />
-			</transition>
-		</router-view>
+		<fade-scroll-area>
+			<router-view v-slot="{ Component }">
+				<transition name="slide">
+					<component :is="Component" />
+				</transition>
+			</router-view>
+		</fade-scroll-area>
 		<site-footer />
 	</main>
 	<main v-else>
@@ -87,4 +89,5 @@ main {
 import RippleGridBackground from "./components/RippleGridBackground.vue";
 import SiteHeader from "./components/Header.vue";
 import SiteFooter from "./components/Footer.vue";
+import FadeScrollArea from "./components/FadeScrollArea.vue";
 </script>
