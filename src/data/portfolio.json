@@ -18,7 +18,7 @@
                 "bash",
                 "docker"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/modular-laravel-app.png",
             "web": null,
             "github": "https://github.com/zuky-dev/laravel-backbone"
         },
@@ -33,7 +33,7 @@
             "technologiesDevicons": [
                 "laravel"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/step-manager-journey.png",
             "web": null,
             "github": null
         },
@@ -50,7 +50,7 @@
                 "vuejs",
                 "vitejs"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/spread-visualisation.png",
             "github": "https://github.com/zuky-dev/spread-visualisation/"
         },
         {
@@ -66,7 +66,7 @@
                 "vuejs",
                 "d3js"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/analytical-nodeview.png",
             "web": null,
             "github": null
         },
@@ -83,7 +83,7 @@
                 "vuejs",
                 "mysql"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/sport-analysis.png",
             "web": null,
             "github": null
         },
@@ -101,7 +101,7 @@
                 "java",
                 "websockets"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/fei-tartarus.png",
             "web": "https://fei-tartarus.github.io/",
             "github": "https://github.com/fei-tartarus?tab=repositories"
         },
@@ -116,7 +116,7 @@
             "technologiesDevicons": [
                 "wordpress"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/falconrs.png",
             "web": "https://falconrs.sk/",
             "github": null
         },
@@ -131,7 +131,7 @@
             "technologiesDevicons": [
                 "wordpress"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/ryong.png",
             "web": "https://ryong.sk/"
         },
         {
@@ -147,7 +147,7 @@
                 "vuejs",
                 "mysql"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/artefact.png",
             "web": "https://artefact.sk/"
         },
         {
@@ -162,7 +162,7 @@
                 "laravel",
                 "google"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/pdf-text-extraction.png",
             "web": null,
             "github": null
         },
@@ -181,9 +181,9 @@
                 "vuejs",
                 "php"
             ],
-            "previewImage": "",
-            "web": "",
-            "github": ""
+            "previewImage": "portfolio/webtech-projects.png",
+            "web": "https://zuky-dev.github.io/webtech-archive/",
+            "github": "https://github.com/zuky-dev/webtech-archive"
         },
         {
             "title": "Nyan Cat",
@@ -199,7 +199,7 @@
                 "javascript",
                 "jquery"
             ],
-            "previewImage": "",
+            "previewImage": "portfolio/nyan-cat.png",
             "web": "https://zuky-dev.github.io/nyan-cat/",
             "github": "https://zuky-dev.github.io/nyan-cat/"
         }

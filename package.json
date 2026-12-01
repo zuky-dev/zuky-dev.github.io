@@ -24,8 +24,6 @@
   "homepage": "https://zuky-dev.github.io",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^5.15.4",
-    "@tsparticles/slim": "^4.6.0",
-    "@tsparticles/vue3": "^4.6.0",
     "bootstrap": "^5.3.9",
     "devicon": "^2.18.0",
     "vue": "^3.5.46",

@@ -1,6 +1,6 @@
 <template>
 	<main v-if="$route.path != '/' && $route.path != '/error'">
-		<particles-background color="#181818" />
+		<ripple-grid-background />
 		<site-header />
 		<router-view v-slot="{ Component }">
 			<transition name="slide">
@@ -10,7 +10,7 @@
 		<site-footer />
 	</main>
 	<main v-else>
-		<particles-background color="#181818" />
+		<ripple-grid-background />
 		<router-view v-slot="{ Component }">
 			<transition name="slide">
 				<component :is="Component" />
@@ -84,7 +84,7 @@ main {
 </style>
 
 <script setup>
-import ParticlesBackground from "./components/ParticlesBackground.vue";
+import RippleGridBackground from "./components/RippleGridBackground.vue";
 import SiteHeader from "./components/Header.vue";
 import SiteFooter from "./components/Footer.vue";
 </script>

@@ -49,6 +49,8 @@
 		height: 250px;
 		width: 100%;
 		object-fit: cover;
+		object-position: top center;
+		transform-origin: top center;
 		opacity: 0.9;
 	}
 
