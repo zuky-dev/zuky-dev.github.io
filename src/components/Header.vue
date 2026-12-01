@@ -31,10 +31,15 @@
 	left: 2%;
 	transform-origin: top left;
 	transform: rotate(-90deg) scale(1.7);
+	opacity: 0;
 
 	#route {
 		font-size: 1rem;
 		font-family: "montserrat";
+	}
+
+	@media (min-width: 992px) {
+		opacity: 1;
 	}
 }
 

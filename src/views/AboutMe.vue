@@ -3,9 +3,10 @@
 		id="aboutMe"
 		class="d-flex flex-column justify-content-center align-items-center"
 	>
-		<h1 class="introduction">{{ introduction }}</h1>
-
 		<div class="container">
+			<div class="row">
+				<h1 class="introduction mx-4">{{ introduction }}</h1>
+			</div>
 			<div class="row mx-4 mb-5">
 				<descriptionPart title="Who am I?">
 					<div class="container m-2" v-html="description"></div>

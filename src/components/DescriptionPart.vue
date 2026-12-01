@@ -22,8 +22,8 @@
 	font-family: "montserrat";
 
 	.descriptionPartTitle {
-		background: rgba(#eaeaea, 0.7);
-		border: 2px solid rgba(#eaeaea, 0.7);
+		background: #eaeaea;
+		border: 2px solid #eaeaea;
 		width: 100%;
 		text-align: center;
 		font-weight: bold;
@@ -32,6 +32,12 @@
 		position: relative;
 		z-index: 100;
 		cursor: pointer;
+
+		// lg and up (Bootstrap media-breakpoint-up(lg)); md and smaller stay fully opaque
+		@media (min-width: 992px) {
+			background: rgba(#eaeaea, 0.7);
+			border-color: rgba(#eaeaea, 0.7);
+		}
 
 		&.active {
 			background: #181818;
@@ -69,7 +75,11 @@
 
 		.detail {
 			border: 2px solid #181818;
-			background: rgba(#eaeaea, 0.7);
+			background: #eaeaea;
+
+			@media (min-width: 992px) {
+				background: rgba(#eaeaea, 0.7);
+			}
 		}
 	}
 

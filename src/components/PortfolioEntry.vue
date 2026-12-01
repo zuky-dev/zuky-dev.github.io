@@ -16,23 +16,23 @@
 					class="m-1"
 				></i>
 			</div>
-			<div class="mt-2">
+			<div class="mt-1">
 				<router-link
 					:to="'/portfolio/' + project.slug"
-					class="button button-inverted"
+					class="button button-inverted p-2"
 				>
 					About</router-link
 				>
 				<a
 					v-if="project.github != null"
 					:href="project.github"
-					class="button button-inverted"
+					class="button button-inverted p-2"
 					>Github</a
 				>
 				<a
 					v-if="project.web != null"
 					:href="project.web"
-					class="button button-inverted"
+					class="button button-inverted p-2"
 					>Web</a
 				>
 			</div>
@@ -51,7 +51,11 @@
 		object-fit: cover;
 		object-position: top center;
 		transform-origin: top center;
-		opacity: 0.9;
+
+		// lg and up (Bootstrap media-breakpoint-up(lg)); md and smaller stay fully opaque
+		@media (min-width: 992px) {
+			opacity: 0.9;
+		}
 	}
 
 	.cover {

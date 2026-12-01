@@ -5,7 +5,7 @@
 	>
 		<div class="container">
 			<div id="info" class="row mx-4 my-5">
-				<div class="col-12 col-md-4 p-0 detailSide">
+				<div class="col-12 col-md-4 p-0 detailSide order-2 order-md-1">
 					<img
 						class="detailSideImg"
 						v-bind:src="'/assets/img/' + detail.previewImage"
@@ -32,7 +32,7 @@
 						>
 					</div>
 				</div>
-				<div class="col-12 col-md-8 p-4">
+				<div class="col-12 col-md-8 p-4 order-1 order-md-2">
 					<h1 class="pb-2">{{ detail.title }}</h1>
 					<div class="d-flex flex-wrap">
 						<span
@@ -66,9 +66,14 @@
 	min-height: 100vh;
 
 	#info {
-		background: rgba(#eaeaea, 0.7);
+		background: #eaeaea;
 		color: #181818;
 		font-family: "montserrat";
+
+		// lg and up (Bootstrap media-breakpoint-up(lg)); md and smaller stay fully opaque
+		@media (min-width: 992px) {
+			background: rgba(#eaeaea, 0.7);
+		}
 
 		h1 {
 			font-weight: bolder;
